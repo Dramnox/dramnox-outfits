@@ -1,8 +1,10 @@
 # Dramnox Outfits
 
+**[Download Dramnox Outfits for Windows (Beta 1.2)](https://github.com/Dramnox/dramnox-outfits/releases/download/v1.2-beta/Dramnox-Outfits-Public-Beta-1.2.zip)**
+
 Custom clothing for No Man's Sky on Windows. The framework builds the mod on your PC using your installed game and the outfit packs you choose.
 
-[Download the latest public beta](https://github.com/Adoyle5150/dramnox-outfits/releases). Installation instructions and the SHA-256 checksum are on the release page.
+[Installation instructions and SHA-256 checksum](https://github.com/Dramnox/dramnox-outfits/releases/tag/v1.2-beta)
 
 ## Ideas and collaboration
 
