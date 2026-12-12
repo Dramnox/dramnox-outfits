@@ -4,8 +4,8 @@ Dramnox Character Studio exports your clothing as a pack containing a manifest a
 
 ## Set up Blender
 
-1. Install Blender 5.2. Download and extract the [Dramnox Outfits Windows beta](https://github.com/Dramnox/dramnox-outfits/releases/tag/v1.2-beta) outside the game folder.
-2. Download [Dramnox Character Studio 0.1.0](https://github.com/Dramnox/dramnox-outfits/releases/download/v1.2-beta/Dramnox-Character-Studio-0.1.0.zip). In Blender, open **Edit → Preferences → Add-ons → Install from Disk**, select the ZIP, and enable **Dramnox Character Studio**.
+1. Install Blender 5.2. Download and extract the [Dramnox Outfits Windows beta](https://github.com/Dramnox/dramnox-outfits/releases/tag/v1.3-beta) outside the game folder.
+2. Download [Dramnox Character Studio 0.1.0](https://github.com/Dramnox/dramnox-outfits/releases/download/v1.3-beta/Dramnox-Character-Studio-0.1.0.zip). In Blender, open **Edit → Preferences → Add-ons → Install from Disk**, select the ZIP, and enable **Dramnox Character Studio**.
 3. In the 3D Viewport, press **N** and open **NMS Wardrobe → Dramnox Creator Kit → Export Pack**.
 
 The add-on supplies the exporter. Use your own Anomaly fitting reference in the stock rest pose. Keep that reference out of the pack you share.
