@@ -2,7 +2,7 @@
 
 Custom clothing for No Man's Sky on Windows. The framework builds the mod on your PC using your installed game and the outfit packs you choose.
 
-[Download the latest public beta](https://github.com/Adoyle5150/dramnox-outfits/releases/latest). Installation instructions and the SHA-256 checksum are on the release page.
+[Download the latest public beta](https://github.com/Adoyle5150/dramnox-outfits/releases). Installation instructions and the SHA-256 checksum are on the release page.
 
 ## Ideas and collaboration
 
